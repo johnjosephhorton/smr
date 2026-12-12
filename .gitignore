@@ -1,0 +1,12 @@
+# Local publisher archive and offline reading copies
+/articles/
+/media/
+/pdf/
+/raw/
+/issue.html
+/index.html
+/essay.html
+/reviews/index.html
+/manifest.json
+/archive.py
+.DS_Store
